@@ -66,6 +66,19 @@ OSTİM Teknik Üniversitesi Fen Bilimleri Enstitüsü'nde **Yazılım Mühendisl
 <table>
   <tr>
     <td width="48%" valign="middle">
+      <a href="belge-dijital-dunya-sempozyumu.jpg"><img src="belge-dijital-dunya-sempozyumu.jpg" alt="Dijital Dünyanın Kullanıcıları Üniversitelerarası Öğrenci Sempozyumu katılım belgesi" width="100%"/></a>
+    </td>
+    <td width="52%" valign="middle">
+      <h4>🔥 Dijital Dünyanın Kullanıcıları Üniversitelerarası Öğrenci Sempozyumu</h4>
+      <p><b><i>“Güvenli Dijitalleşme ve Yapay Zekâ Etiği Bağlamında Proaktif Risk Algılama: YOLOv8 Tabanlı Erken Uyarı Sistemi”</i></b> bildirisiyle</p>
+      <p>📅 19 Haziran 2026 · Katılım belgesi<br/>
+      🏛️ Ev sahibi: <b>Erzincan Binali Yıldırım Üniversitesi</b><br/>
+      🤝 Erzincan Valiliği ve Erzincan Belediyesi<br/>
+      📄 <a href="https://ogrencisempozyumu.ebyu.edu.tr/Sempozyum_Bildiri_Kitabi.pdf#page=280">Bildiri kitabı, s. 277–290</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="48%" valign="middle">
       <a href="belge-ulusal-ogrenci-kongresi.jpg"><img src="belge-ulusal-ogrenci-kongresi.jpg" alt="Ulusal Öğrenci Kongresi katılım belgesi" width="100%"/></a>
     </td>
     <td width="52%" valign="middle">
